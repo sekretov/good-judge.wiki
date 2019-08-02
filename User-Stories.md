@@ -2,8 +2,8 @@ Welcome to the good-judge wiki!
 
 ## Roles
 
-Administrator
-Guest
+* Administrator
+* Guest
 
 ## Stories
 
